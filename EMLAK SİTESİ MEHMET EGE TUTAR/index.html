@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TUTAR EMLAK - Ana Sayfa</title>
+
+    <style>
+      body {
+        margin: 0;
+        background: #f2f2f2;
+        font-family: Arial, sans-serif;
+      }
+
+      /* ÜST MENÜ */
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px;
+        font-size: 22px;
+        font-weight: bold;
+      }
+
+      .menu-icon {
+        font-size: 28px;
+        cursor: pointer;
+      }
+
+      /* KARTLAR */
+      /* KARTLAR */
+      .container {
+        width: 92%;
+        margin: auto;
+        margin-top: 10px;
+
+        display: flex; /* Kartları yan yana dizmek için */
+        flex-wrap: wrap; /* Satır taşarsa alt satıra geçmesi için */
+        gap: 15px; /* Kartlar arasına boşluk */
+      }
+
+      .card {
+        background: #dedede;
+        padding: 10px;
+        border-radius: 15px;
+        text-decoration: none;
+        color: black;
+
+        flex: 1 1 calc(50% - 15px); /* Yüzde 50 genişlik, aralara gap bırakıyor */
+        box-sizing: border-box; /* Padding ve border dahil olsun */
+      }
+
+      .card img {
+        width: 100%;
+        height: 180px;
+        border-radius: 15px;
+        object-fit: cover;
+      }
+
+      .card-title {
+        margin-top: 10px;
+        font-size: 18px;
+        font-weight: bold;
+      }
+
+      .card-price {
+        font-size: 17px;
+        font-weight: bold;
+        margin-top: 5px;
+        color: #222;
+      }
+
+      /* ALT MENÜ */
+      .bottom-menu {
+        position: fixed;
+        width: 100%;
+        background: #dedede;
+        bottom: 0;
+        left: 0;
+        border-radius: 20px 20px 0 0;
+        padding: 10px 0;
+        display: flex;
+        justify-content: space-around;
+        font-size: 18px;
+        font-weight: bold;
+      }
+
+      .bottom-menu div {
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ÜST MENU -->
+    <header>
+      <div>TUTAR EMLAK</div>
+      <div class="menu-icon">☰</div>
+    </header>
+
+    <!-- İLAN KARTLARI -->
+    <div class="container">
+      <a href="ilan1.html" class="card">
+        <img src="resimler/indir (1).jpeg">
+        <div class="card-title">4+1 DAİRE / ANKARA-MAMAK</div>
+        <div class="card-price">3.200.000 TL</div>
+      </a>
+
+      <a href="ilan2.html" class="card">
+        <img src="resimler/indir (3).jpeg" />
+        <div class="card-title">2+1 PREFABRİK / İSTANBUL-ŞİLE</div>
+        <div class="card-price">1.500.000 TL</div>
+      </a>
+
+      <a href="ilan3.html" class="card">
+        <img src="resimler/indir (4).jpeg" />
+        <div class="card-title">5+2 VİLLA / KÜTAHYA-HİSARCIK</div>
+        <div class="card-price">5.900.000 TL</div>
+      </a>
+
+      <a href="ilan4.html" class="card">
+        <img src="resimler/indir (2).jpeg" />
+        <div class="card-title">2+1 DAİRE / MALATYA-DARENDE</div>
+        <div class="card-price">4.350.000 TL</div>
+      </a>
+
+      <a href="ilan5.html" class="card">
+        <img src="resimler/images.jpeg" />
+        <div class="card-title">3+1 İSTANBUL - KARTAL</div>
+        <div class="card-price">8.750.000 TL</div>
+      </a>
+
+      <a href="ilan6.html" class="card">
+        <img src="resimler/indir (5).jpeg" />
+        <div class="card-title">2+1 DAİRE / KOCAELİ - KANDIRA</div>
+        <div class="card-price">2.175.000 TL</div>
+      </a>
+    </div>
+
+    <!-- ALT MENU -->
+    <div class="bottom-menu">
+      <div>Ana Sayfa</div>
+      <div>Favoriler</div>
+      <div>Profil</div>
+    </div>
+  </body>
+</html>
